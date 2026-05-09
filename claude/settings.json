@@ -1,0 +1,8 @@
+{
+  "model": "opus",
+  "effortLevel": "high",
+  "statusLine": {
+    "type": "command",
+    "command": "/Users/tar/.claude/statusline.py"
+  }
+}

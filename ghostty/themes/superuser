@@ -1,0 +1,23 @@
+background = 262a33
+foreground = e5f7ef
+cursor-color = 43ffaf
+cursor-text = 262a33
+selection-background = 526777
+selection-foreground = e5f7ef
+
+palette = 0=#1f232c
+palette = 1=#ff5f5f
+palette = 2=#43ffaf
+palette = 3=#ffd866
+palette = 4=#6ab0ff
+palette = 5=#c792ea
+palette = 6=#5ee5d4
+palette = 7=#b8c5d0
+palette = 8=#526777
+palette = 9=#ff8a8a
+palette = 10=#6effc8
+palette = 11=#ffe393
+palette = 12=#8ec5ff
+palette = 13=#d7b3ff
+palette = 14=#92f3e6
+palette = 15=#e5f7ef
